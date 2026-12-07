@@ -1,0 +1,11 @@
+# Environment & local DB
+.env
+storage/world_mobile.sqlite
+storage/logs/*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.bak
